@@ -1,0 +1,25 @@
+@url = http://localhost:3000
+
+GET {{url}}/health
+###
+GET {{url}}/api/sensors?page=2&limit=10
+###
+GET {{url}}/api/sensors/search?location=Львів&minNoise=40&page=1&limit=5
+###
+GET {{url}}/api/sensors/statistics/summary
+###
+GET {{url}}/api/sensors/statistics/by-status
+###
+POST {{url}}/api/sensors
+Content-Type: application/json
+
+{"name":"Demo-test","location":"Львів","batteryLevel":50,"noiseLevel":45}
+###
+# Вставте _id з відповіді POST
+@id = PASTE_ID
+PATCH {{url}}/api/sensors/{{id}}
+Content-Type: application/json
+
+{"batteryLevel":75}
+###
+DELETE {{url}}/api/sensors/{{id}}

@@ -1,0 +1,16 @@
+{
+  "name": "lab8",
+  "version": "1.0.0",
+  "description": "NoiseSensor — стан одного датчика (id, district, location, noiseLevel, measurements) + методи getStatus(), updateNoiseLevel(), addMeasurement() + static isValidNoiseLevel(), static fromObject().",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
